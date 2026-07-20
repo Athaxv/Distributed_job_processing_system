@@ -1,0 +1,16 @@
+services:
+  redis:
+    image: redis:7-alpine
+    ports: 
+    - "6379:6379"
+
+
+  postgres:
+    image: postgres:14-alpine
+    environment:
+      POSTGRES_USER: job
+      POSTGRES_PASSWORD: job123
+      POSTGRES_DB: jobs
+    ports:
+     - "5432:5432"
+    
